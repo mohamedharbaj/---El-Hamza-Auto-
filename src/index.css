@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/*
+ * El Hamza Auto (الهمزة أوطو) — Brand Color Tokens
+ * Extracted directly from the official El Hamza Auto badge logo:
+ * - Primary Gold: #F5B800 (amber gold trim & "أوطو / Auto" lettering)
+ * - Secondary Obsidian: #111317 (deep charcoal metallic shield)
+ * - Accent Crimson: #D92D20 (taillight red for alerts & urgent expiry)
+ * Change the values below to restyle the entire marketplace from one place.
+ */
+:root {
+  --brand-primary: #F5B800;
+  --brand-primary-hover: #D9A200;
+  --brand-primary-soft: #FFF8E1;
+  --brand-secondary: #111317;
+  --brand-secondary-surface: #1C1F26;
+  --brand-accent: #D92D20;
+  --brand-accent-soft: #FEF3F2;
+
+  --surface-canvas: #F8F8F6;
+  --surface-card: #FFFFFF;
+  --surface-muted: #F1F1ED;
+  --border-hairline: #E4E4DF;
+
+  --text-ink: #111317;
+  --text-muted: #5C606B;
+  --text-subtle: #8A8F99;
+}
+
+@theme {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-primary-soft: var(--brand-primary-soft);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-surface: var(--brand-secondary-surface);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+
+  --color-canvas: var(--surface-canvas);
+  --color-card: var(--surface-card);
+  --color-muted: var(--surface-muted);
+  --color-hairline: var(--border-hairline);
+
+  --color-ink: var(--text-ink);
+  --color-ink-muted: var(--text-muted);
+  --color-ink-subtle: var(--text-subtle);
+
+  --font-sans: "Cairo", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Cairo", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+[dir="rtl"] body {
+  font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+[dir="ltr"] body {
+  font-family: "Plus Jakarta Sans", "Cairo", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Smooth subtle scrollbar for thumbnail galleries */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
